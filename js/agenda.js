@@ -27,6 +27,7 @@ const ATIVIDADES = [
    CDs – EXATAMENTE OS SEUS (COM TRATAMENTO)
 ========================= */
 const CDS_RAW = [
+  "CD - Água Boa",
   "CD - Alagoinhas",
   "CD - Andradina",
   "CD - Angra dos Reis",
